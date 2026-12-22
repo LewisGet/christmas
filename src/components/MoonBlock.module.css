@@ -1,0 +1,128 @@
+.moonBlock
+{
+  position: absolute;
+  top: 6%;
+  right: 12%;
+  width: clamp(110px, 18vw, 190px);
+  aspect-ratio: 1;
+  z-index: 2;
+  will-change: transform;
+}
+
+.halo
+{
+  position: absolute;
+  inset: -35%;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffffff 0%, transparent 65%);
+  opacity: 0.4;
+}
+
+.haloYellow
+{
+  position: absolute;
+  inset: -35%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 214, 120, 0.55) 0%, rgba(255, 200, 90, 0.18) 45%, transparent 70%);
+  opacity: 0;
+  animation: moonHaloCrossfade 3.2s ease-in-out infinite alternate;
+}
+
+@keyframes moonHaloCrossfade
+{
+  from
+  {
+    opacity: 0;
+  }
+
+  to
+  {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce)
+{
+  .haloYellow
+  {
+    animation: none;
+    opacity: 0.5;
+  }
+}
+
+.disc
+{
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  overflow: hidden;
+  background: radial-gradient(circle at 35% 32%, #fffbe8, #f3e2ac 55%, #d9bd7a);
+  box-shadow: inset -18px -14px 34px rgba(140, 105, 40, 0.45);
+}
+
+.image
+{
+  position: absolute;
+  inset: 16%;
+  width: 68%;
+  height: 68%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px dashed rgba(120, 90, 30, 0.6);
+}
+
+.crater
+{
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(180, 150, 90, 0.35);
+}
+
+.craterA
+{
+  width: 16%;
+  height: 16%;
+  left: 14%;
+  top: 58%;
+}
+
+.craterB
+{
+  width: 11%;
+  height: 11%;
+  right: 16%;
+  top: 22%;
+}
+
+.craterC
+{
+  width: 8%;
+  height: 8%;
+  right: 30%;
+  bottom: 14%;
+}
+
+@media (max-width: 640px)
+{
+  .moonBlock
+  {
+    right: 6%;
+    width: clamp(84px, 26vw, 130px);
+  }
+}
+
+.haloBlood
+{
+  position: absolute;
+  inset: -35%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(220, 0, 15, 1) 0%, rgba(180, 0, 10, 0.55) 45%, transparent 72%);
+  opacity: 0;
+  animation: moonHaloCrossfade 3.2s ease-in-out infinite alternate;
+}
+
+.discBlood
+{
+  background: radial-gradient(circle at 35% 32%, #ff8a7a, #c62828 55%, #6d0d12);
+  box-shadow: inset -18px -14px 34px rgba(60, 0, 5, 0.6);
+}

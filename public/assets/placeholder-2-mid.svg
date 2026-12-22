@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <!-- Placeholder layer 2 (middle): pine hill and a lit village. Transparent background. -->
+  <defs>
+    <g id="pine">
+      <rect x="-5" y="-26" width="10" height="30" fill="#3a2a1e"/>
+      <path d="M0 -170 L42 -86 L20 -86 L52 -20 L-52 -20 L-20 -86 L-42 -86 Z" fill="#0b3532"/>
+      <path d="M0 -170 L20 -128 L6 -134 L0 -122 L-8 -134 L-20 -128 Z" fill="#dcecf7" opacity=".85"/>
+    </g>
+    <g id="house">
+      <rect x="-58" y="-78" width="116" height="78" fill="#274b5c"/>
+      <path d="M-72 -74 L0 -132 L72 -74 Z" fill="#17394a"/>
+      <path d="M-72 -74 L0 -132 L72 -74 L58 -74 L0 -120 L-58 -74 Z" fill="#e8f2f9"/>
+      <rect x="30" y="-126" width="16" height="34" fill="#1d3f50"/>
+      <rect x="-40" y="-58" width="24" height="26" rx="3" fill="#ffd98a"/>
+      <rect x="16" y="-58" width="24" height="26" rx="3" fill="#ffca6a"/>
+      <path d="M-28 -58 V-32 M-40 -45 H-16 M28 -58 V-32 M16 -45 H40" stroke="#8a5a2b" stroke-width="3"/>
+      <rect x="-11" y="-46" width="22" height="46" rx="9" fill="#5a3a24"/>
+      <circle cx="5" cy="-24" r="2.6" fill="#f2c66d"/>
+      <path d="M-58 -78 h116 v8 h-116z" fill="#ffffff" opacity=".25"/>
+    </g>
+  </defs>
+
+  <!-- rolling hill -->
+  <path d="M0 740 Q320 660 640 712 Q960 764 1240 700 Q1440 656 1600 700 L1600 1000 L0 1000 Z" fill="#0e3d3a"/>
+  <path d="M0 740 Q320 660 640 712 Q960 764 1240 700 Q1440 656 1600 700 L1600 726 Q1440 684 1240 726 Q960 790 640 738 Q320 688 0 766 Z" fill="#e6f1f8" opacity=".9"/>
+
+  <!-- back row of pines -->
+  <g opacity=".92">
+    <use href="#pine" transform="translate(70 742) scale(.95)"/>
+    <use href="#pine" transform="translate(185 724) scale(1.2)"/>
+    <use href="#pine" transform="translate(300 738) scale(.8)"/>
+    <use href="#pine" transform="translate(1245 722) scale(1.15)"/>
+    <use href="#pine" transform="translate(1370 712) scale(.9)"/>
+    <use href="#pine" transform="translate(1490 730) scale(1.3)"/>
+    <use href="#pine" transform="translate(1585 742) scale(.85)"/>
+  </g>
+
+  <!-- village -->
+  <use href="#house" transform="translate(655 772) scale(.92)"/>
+  <use href="#house" transform="translate(815 788) scale(1.12)"/>
+  <use href="#house" transform="translate(965 770) scale(.8)"/>
+  <g fill="#ffffff" opacity=".2">
+    <circle cx="878" cy="636" r="9"/><circle cx="890" cy="612" r="12"/><circle cx="906" cy="584" r="15"/>
+    <circle cx="700" cy="640" r="7"/><circle cx="710" cy="618" r="10"/>
+  </g>
+  <!-- warm window glow on snow -->
+  <ellipse cx="815" cy="806" rx="190" ry="20" fill="#ffd98a" opacity=".16"/>
+
+  <!-- front pines framing the village -->
+  <use href="#pine" transform="translate(440 800) scale(1.45)"/>
+  <use href="#pine" transform="translate(545 822) scale(1.05)"/>
+  <use href="#pine" transform="translate(1105 812) scale(1.35)"/>
+  <use href="#pine" transform="translate(1195 832) scale(.95)"/>
+  <use href="#pine" transform="translate(120 838) scale(1.5)"/>
+  <use href="#pine" transform="translate(1485 846) scale(1.55)"/>
+</svg>

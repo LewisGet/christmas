@@ -1,0 +1,90 @@
+.hero
+{
+  position: fixed;
+  inset: 0;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 1.25rem;
+  pointer-events: none;
+}
+
+.subtitle
+{
+  margin-top: 1rem;
+  font-size: clamp(1.05rem, 4vw, 1.6rem);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: rgba(255, 255, 255, 0.92);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.3);
+}
+
+.title
+{
+  white-space: nowrap;
+  font-size: clamp(2rem, 8vw, 4rem);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+}
+
+.name
+{
+  color: inherit;
+}
+
+.form
+{
+  pointer-events: auto;
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.input
+{
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 1rem;
+}
+
+.input::placeholder
+{
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.button
+{
+  padding: 0.55rem 1.3rem;
+  border: 0;
+  border-radius: 999px;
+  background: #c62828;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.exclaim
+{
+  margin-left: -0.18em;
+  margin-right: -0.18em;
+}
+
+.small
+{
+  margin-top: 0.6rem;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.75);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.3);
+}

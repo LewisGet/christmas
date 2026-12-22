@@ -1,0 +1,22 @@
+.stage
+{
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: #0b1e3a;
+}
+
+.layer
+{
+  position: absolute;
+  inset: -4%;
+  will-change: transform;
+}
+
+.image
+{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}

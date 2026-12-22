@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <!-- Placeholder layer 1 (back): night sky and far mountains. The moon is its own block in index.html (MoonBlock). Replace this file or the img src in index.html. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#060f22"/>
+      <stop offset="0.45" stop-color="#0d2a4d"/>
+      <stop offset="0.78" stop-color="#17506b"/>
+      <stop offset="1" stop-color="#1d6a7a"/>
+    </linearGradient>
+    <radialGradient id="horizon" cx="0.5" cy="1" r="0.9">
+      <stop offset="0" stop-color="#f2c66d" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#f2c66d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <rect width="1600" height="1000" fill="url(#horizon)"/>
+  <!-- stars removed: independent floating StarsBlock layer -->
+  <!-- far mountains -->
+  <path d="M0 640 L180 470 L300 570 L470 420 L620 560 L760 450 L920 590 L1080 440 L1240 580 L1390 470 L1600 610 L1600 1000 L0 1000 Z" fill="#1d4266"/>
+  <g fill="#dcecf7" opacity=".92">
+    <path d="M470 420 L520 466 L492 458 L470 476 L448 458 L424 464 Z"/>
+    <path d="M1080 440 L1126 484 L1100 476 L1080 492 L1060 476 L1036 482 Z"/>
+    <path d="M180 470 L220 508 L198 500 L180 514 L162 500 L142 506 Z"/>
+    <path d="M760 450 L800 488 L778 480 L760 494 L742 480 L722 486 Z"/>
+    <path d="M1390 470 L1428 506 L1407 498 L1390 512 L1373 498 L1354 504 Z"/>
+  </g>
+  <!-- nearer ridge -->
+  <path d="M0 760 L240 620 L430 720 L640 600 L860 730 L1080 615 L1300 725 L1600 630 L1600 1000 L0 1000 Z" fill="#14334f"/>
+  <g fill="#cfe4f2" opacity=".8">
+    <path d="M640 600 L682 638 L658 630 L640 644 L622 630 L600 636 Z"/>
+    <path d="M1080 615 L1120 652 L1097 644 L1080 658 L1063 644 L1042 650 Z"/>
+    <path d="M240 620 L278 654 L256 647 L240 660 L224 647 L204 652 Z"/>
+  </g>
+</svg>
